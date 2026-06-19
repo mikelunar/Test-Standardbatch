@@ -1,0 +1,154 @@
+:root {
+  --bg: #0c0906;
+  --bg-alt: #100d09;
+  --bg-card: #1c1510;
+  --bg-footer: #0a0704;
+  --text: #f2ede4;
+  --accent-red: #c4362a;
+  --gold: #c8986a;
+}
+
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font-sarabun), sans-serif;
+  overflow-x: hidden;
+}
+
+.font-space {
+  font-family: var(--font-space), sans-serif;
+}
+
+/* ── animations ───────────────────────────── */
+@keyframes heroFloat {
+  0%,
+  100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-20px);
+  }
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(28px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.anim-fade-up {
+  animation: fadeInUp 0.85s ease both;
+}
+.anim-fade-up-slow {
+  animation: fadeInUp 1s 0.2s ease both;
+}
+.anim-float {
+  animation: heroFloat 4.5s ease-in-out infinite;
+}
+
+/* ── hover states (replace the design's style-hover attr) ── */
+.sb-nav-link {
+  transition: color 0.2s;
+}
+.sb-nav-link:hover {
+  color: var(--text);
+}
+
+.sb-footer-link {
+  transition: color 0.2s;
+}
+.sb-footer-link:hover {
+  color: rgba(242, 237, 228, 0.8);
+}
+
+.sb-btn-primary {
+  transition: opacity 0.2s, transform 0.15s;
+}
+.sb-btn-primary:hover {
+  opacity: 0.88;
+  transform: translateY(-1px);
+}
+
+.sb-btn-hero {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.sb-btn-hero:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 14px 36px rgba(196, 54, 42, 0.6);
+}
+
+.sb-btn-ghost {
+  transition: color 0.2s;
+}
+.sb-btn-ghost:hover {
+  color: var(--text);
+}
+
+.sb-feature {
+  transition: border-color 0.2s;
+}
+.sb-feature:hover {
+  border-color: rgba(194, 143, 92, 0.28);
+}
+
+.sb-social {
+  transition: opacity 0.2s, transform 0.2s;
+}
+.sb-social:hover {
+  opacity: 0.9;
+  transform: translateY(-2px);
+}
+
+/* ── product cards (accent driven by --accent / --tag-text vars) ── */
+.sb-card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.sb-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 28px 60px rgba(0, 0, 0, 0.65),
+    0 0 0 1px color-mix(in srgb, var(--accent) 40%, transparent),
+    0 0 48px color-mix(in srgb, var(--accent) 10%, transparent);
+}
+
+.sb-card-btn {
+  background: color-mix(in srgb, var(--accent) 14%, transparent);
+  border: 1px solid color-mix(in srgb, var(--accent) 35%, transparent);
+  color: var(--tag-text);
+  transition: background 0.2s, border-color 0.2s;
+}
+.sb-card-btn:hover {
+  background: color-mix(in srgb, var(--accent) 26%, transparent);
+  border-color: color-mix(in srgb, var(--accent) 65%, transparent);
+}
+
+.sb-tag {
+  background: color-mix(in srgb, var(--accent) 12%, transparent);
+  border: 1px solid color-mix(in srgb, var(--accent) 28%, transparent);
+  color: var(--tag-text);
+}
+
+/* ── responsive (mirrors the design's @media 640px rules) ── */
+@media (max-width: 640px) {
+  .sb-brand-name,
+  .sb-nav-links,
+  .sb-hero-img {
+    display: none !important;
+  }
+}
