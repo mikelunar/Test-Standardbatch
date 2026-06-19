@@ -13,11 +13,11 @@ const GALLERY_ITEMS = [
     delay: 0,
   },
   {
-    src: "/gallery-beans.jpg",
-    caption: "เมล็ดคัดพิเศษ",
-    desc: "คัดจากแหล่งปลูกที่ไว้ใจได้",
+    src: "/barista.png",
+    caption: "Medium Dark Roast",
+    desc: "ทุกแก้วคือประสบการณ์ใหม่",
     span: "normal",
-    delay: 80,
+    delay: 200,
   },
   {
     src: "/gallery-brewing.jpg",
@@ -34,18 +34,46 @@ const GALLERY_ITEMS = [
     delay: 100,
   },
   {
-    src: "/gallery-cup.jpg",
+    src: "/package-standardBatch.png",
+    caption: "แพ็กเกจจิ้งพรีเมียม",
+    desc: "บรรจุสดใส่ถุง พร้อมส่งถึงบ้าน",
+    span: "normal",
+    delay: 280,
+  },
+  {
+    src: "/MediumDark.png",
     caption: "รสชาติที่ใช่",
     desc: "ทุกแก้วคือประสบการณ์ใหม่",
     span: "normal",
     delay: 200,
   },
   {
-    src: "/gallery-packaging.jpg",
-    caption: "แพ็กเกจจิ้งพรีเมียม",
-    desc: "บรรจุสดใส่ถุง พร้อมส่งถึงบ้าน",
+    src: "/bewwing.png",
+    caption: "รสชาติที่ใช่",
+    desc: "ทุกแก้วคือประสบการณ์ใหม่",
     span: "normal",
-    delay: 280,
+    delay: 200,
+  },
+  {
+    src: "/MediumLight.png",
+    caption: "รสชาติที่ใช่",
+    desc: "ทุกแก้วคือประสบการณ์ใหม่",
+    span: "normal",
+    delay: 200,
+  },
+  {
+    src: "/gallery-beans.jpg",
+    caption: "เมล็ดคัดพิเศษ",
+    desc: "คัดจากแหล่งปลูกที่ไว้ใจได้",
+    span: "normal",
+    delay: 80,
+  },
+  {
+    src: "/Medium.png",
+    caption: "รสชาติที่ใช่",
+    desc: "ทุกแก้วคือประสบการณ์ใหม่",
+    span: "normal",
+    delay: 200,
   },
 ];
 
@@ -107,7 +135,7 @@ export default function Gallery() {
                   cursor: "pointer",
                   border: "1px solid rgba(200,152,106,0.08)",
                 }}
-                // @ts-ignore — onClick on Reveal div is fine
+              // @ts-ignore — onClick on Reveal div is fine
               >
                 <div
                   onClick={() => setLightbox(item)}
