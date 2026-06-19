@@ -144,6 +144,18 @@ body {
   color: var(--tag-text);
 }
 
+/* ── gallery ───────────────────────────────────────────── */
+.sb-gallery-item:hover .sb-gallery-img {
+  transform: scale(1.06);
+}
+.sb-gallery-item:hover .sb-gallery-overlay {
+  opacity: 1 !important;
+}
+.sb-gallery-item:hover .sb-gallery-icon {
+  opacity: 1 !important;
+  transform: scale(1) !important;
+}
+
 /* ── responsive (mirrors the design's @media 640px rules) ── */
 @media (max-width: 640px) {
   .sb-brand-name,

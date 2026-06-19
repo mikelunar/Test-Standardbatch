@@ -3,6 +3,7 @@ import Hero from "@/components/Hero";
 import About from "@/components/About";
 import Products from "@/components/Products";
 import Order from "@/components/Order";
+import Gallery from "@/components/Gallery";
 import Footer from "@/components/Footer";
 import { getProducts } from "@/lib/products";
 
@@ -20,6 +21,7 @@ export default async function Home() {
         <Hero />
         <About />
         <Products products={products} />
+        <Gallery />
         <Order />
       </main>
       <Footer />
