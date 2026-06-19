@@ -27,7 +27,7 @@ export default function Order() {
               lineHeight: 1.7,
             }}
           >
-            ติดต่อได้ผ่าน Facebook หรือ LINE สะดวกรวดเร็ว เก็บเงินปลายทาง ส่งทั่วไทย
+            ติดต่อได้ผ่าน Facebook หรือ LINE สะดวกรวดเร็ว พร้อมส่งทั่วไทย
           </p>
         </Reveal>
 
